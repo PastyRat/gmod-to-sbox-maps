@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+
+# Machine-specific folder choices written by the picker
+gmod_map_picker_settings.json
